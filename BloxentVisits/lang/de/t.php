@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'cookies' => 'Cookies und Dienste',
+    'intro' => 'Was dieser Shop in deinem Browser speichert, und wer sonst noch etwas erfährt, wenn du dich hier umsiehst.',
+    'change' => 'Cookies ändern',
+    'ask' => 'Dürfen wir Dienste anderer laden?',
+    'ask_why' => 'Sie zeigen uns, was in diesem Shop gut funktioniert oder welche Anzeige dich hergebracht hat. Der Shop läuft auch ohne sie.',
+    'more' => 'Was das ist',
+    'all' => 'Alle erlauben',
+    'none' => 'Nur Notwendiges',
+    'choose' => 'Auswählen',
+    'save' => 'Auswahl speichern',
+    'need' => 'Notwendig',
+    'need_what' => 'Anmeldung, Warenkorb, Sprache und deine Antwort hier.',
+    'need_long' => 'Ein Cookie hält dich angemeldet und merkt sich den Warenkorb. Ein weiteres schützt Formulare vor Missbrauch. Eines merkt sich deine Antwort hier. Ohne sie funktioniert der Shop nicht.',
+    'own' => 'Wie wir selbst Besuche zählen',
+    'own_long' => 'Wir zählen Besuche ohne Cookies. Aus deiner Adresse und deinem Browser wird ein kurzes Zeichen, das niemand zurückrechnen kann und das nur bis Mitternacht gilt. Wir behalten Seite, vorherige Website, Land, Gerät und Sprache für :months Monate, aber nicht, wer du warst. Wenn du bestellst, vermerken wir bei der Bestellung, woher du kamst.',
+    'always' => 'Ohne Cookies',
+    'always_what' => 'Diese Dienste erhalten beim Laden einer Seite deine Adresse, speichern aber nichts in deinem Browser.',
+    'numbers' => 'Statistik',
+    'numbers_what' => 'Zeigt uns, welche Seiten helfen und welche nicht.',
+    'ads' => 'Werbung',
+    'ads_what' => 'Zeigt uns, welche Anzeige jemanden hergebracht hat, und kann dir anderswo passende Werbung zeigen.',
+    'days' => 'Cookies bleiben bis zu :days Tage',
+];

@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'cookies' => 'Cookies et services',
+    'intro' => 'Ce que cette boutique garde dans votre navigateur, et qui d\'autre apprend quelque chose pendant votre visite.',
+    'change' => 'Modifier les cookies',
+    'ask' => 'Pouvons-nous charger des services tiers ?',
+    'ask_why' => 'Ils nous montrent ce qui marche dans cette boutique, ou quelle annonce vous a amené ici. La boutique fonctionne aussi bien sans eux.',
+    'more' => 'En savoir plus',
+    'all' => 'Tout autoriser',
+    'none' => 'Seulement le nécessaire',
+    'choose' => 'Choisir',
+    'save' => 'Enregistrer mon choix',
+    'need' => 'Nécessaire',
+    'need_what' => 'Connexion, panier, langue et votre réponse ici.',
+    'need_long' => 'Un cookie vous garde connecté et retient votre panier. Un autre protège les formulaires contre les abus. Un troisième retient votre réponse ici. La boutique ne fonctionne pas sans eux.',
+    'own' => 'Comment nous comptons les visites',
+    'own_long' => 'Nous comptons les visites sans cookies. Votre adresse et votre navigateur deviennent un signe court que personne ne peut déchiffrer et qui ne vaut que jusqu\'à minuit. Nous gardons la page, le site d\'où vous venez, le pays, l\'appareil et la langue pendant :months mois, mais pas qui vous étiez. Quand vous commandez, nous notons avec la commande d\'où vous veniez.',
+    'always' => 'Sans cookies',
+    'always_what' => 'Ces services reçoivent votre adresse au chargement d\'une page, mais ne gardent rien dans votre navigateur.',
+    'numbers' => 'Statistiques',
+    'numbers_what' => 'Nous montrent quelles pages aident et lesquelles non.',
+    'ads' => 'Publicité',
+    'ads_what' => 'Nous montre quelle annonce a amené quelqu\'un, et peut vous présenter ailleurs des annonces adaptées.',
+    'days' => 'les cookies restent jusqu\'à :days jours',
+];

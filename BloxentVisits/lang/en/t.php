@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'cookies' => 'Cookies and services',
+    'intro' => 'What this shop keeps in your browser, and who else learns something when you look around here.',
+    'change' => 'Change cookies',
+    'ask' => 'May we load services of others?',
+    'ask_why' => 'They tell us what works in this shop, or which ad brought you here. The shop works without them just as well.',
+    'more' => 'What that is',
+    'all' => 'Allow all',
+    'none' => 'Only needed ones',
+    'choose' => 'Choose',
+    'save' => 'Save my choice',
+    'need' => 'Needed',
+    'need_what' => 'Sign-in, cart, language and your answer here.',
+    'need_long' => 'One cookie keeps you signed in and holds your cart. Another one protects forms against misuse. One remembers what you answered here. The shop does not work without them.',
+    'own' => 'How we count visits ourselves',
+    'own_long' => 'We count visits without cookies. Your address and browser become a short sign that nobody can turn back, and it only holds until midnight. We keep the page, the site you came from, country, device and language for :months months, but not who you were. When you order, we note with the order where you came from.',
+    'always' => 'Without cookies',
+    'always_what' => 'These services get your address when a page loads, but keep nothing in your browser.',
+    'numbers' => 'Numbers',
+    'numbers_what' => 'Show us which pages help and which do not.',
+    'ads' => 'Ads',
+    'ads_what' => 'Show us which ad brought somebody here, and may show you matching ads elsewhere.',
+    'days' => 'cookies stay up to :days days',
+];

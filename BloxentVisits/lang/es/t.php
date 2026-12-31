@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'cookies' => 'Cookies y servicios',
+    'intro' => 'Lo que esta tienda guarda en tu navegador, y quién más se entera de algo cuando miras por aquí.',
+    'change' => 'Cambiar las cookies',
+    'ask' => '¿Podemos cargar servicios de terceros?',
+    'ask_why' => 'Nos muestran qué funciona en esta tienda o qué anuncio te trajo aquí. La tienda funciona igual de bien sin ellos.',
+    'more' => 'Qué es esto',
+    'all' => 'Permitir todo',
+    'none' => 'Solo lo necesario',
+    'choose' => 'Elegir',
+    'save' => 'Guardar mi elección',
+    'need' => 'Necesario',
+    'need_what' => 'Inicio de sesión, carrito, idioma y tu respuesta aquí.',
+    'need_long' => 'Una cookie mantiene tu sesión y guarda tu carrito. Otra protege los formularios contra abusos. Otra recuerda tu respuesta aquí. Sin ellas la tienda no funciona.',
+    'own' => 'Cómo contamos las visitas',
+    'own_long' => 'Contamos las visitas sin cookies. Tu dirección y tu navegador se convierten en un signo corto que nadie puede descifrar y que solo vale hasta medianoche. Guardamos la página, el sitio del que vienes, el país, el dispositivo y el idioma durante :months meses, pero no quién eras. Cuando haces un pedido, anotamos con él de dónde venías.',
+    'always' => 'Sin cookies',
+    'always_what' => 'Estos servicios reciben tu dirección al cargar una página, pero no guardan nada en tu navegador.',
+    'numbers' => 'Estadísticas',
+    'numbers_what' => 'Nos muestran qué páginas ayudan y cuáles no.',
+    'ads' => 'Publicidad',
+    'ads_what' => 'Nos muestra qué anuncio trajo a alguien, y puede enseñarte anuncios adecuados en otros sitios.',
+    'days' => 'las cookies duran hasta :days días',
+];
